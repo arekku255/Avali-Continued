@@ -46,7 +46,7 @@
     <costList>
       <AvaliNanoFibre>5</AvaliNanoFibre>
     </costList>
-    <designatorDropdown>Floor_Carpet</designatorDropdown>
+    <designatorDropdown>Floor_AvaliCarpet</designatorDropdown>
     <statBases>
       <Beauty>1</Beauty>
       <Flammability>0.2</Flammability>

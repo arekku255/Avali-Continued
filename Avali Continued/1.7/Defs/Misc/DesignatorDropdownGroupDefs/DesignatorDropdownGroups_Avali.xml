@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Vanilla Floor_Carpet is a colour-swatch grid for dyed carpets in 1.7;
+       Avali carpets are patterned textures, so they get a plain list. -->
+  <DesignatorDropdownGroupDef>
+    <defName>Floor_AvaliCarpet</defName>
+    <label>avali carpet</label>
+    <iconSource>Placed</iconSource>
+    <includeEyeDropperTool>true</includeEyeDropperTool>
+  </DesignatorDropdownGroupDef>
+
+</Defs>
